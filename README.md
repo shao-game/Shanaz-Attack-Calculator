@@ -1,6 +1,6 @@
 # シャナズ専用 総合攻撃力計算機 (Shanaz Attack Calculator)
 
-**👉 [ツールを利用する / Use the Tool / 도구 사용하기](https://shao-game.github.io/Shahnaz-calc/)**
+**👉 [ツールを利用する / Use the Tool / 도구 사용하기](https://shao-game.github.io/Shanaz-Attack-Calculator/)**
 
 [日本語](#japanese) | [English](#english) | [한국어](#korean)
 
@@ -17,7 +17,7 @@
 * **多言語対応:** ツール本体は日本語、英語、韓国語の3言語をサポートしています。
 
 ### 使い方
-1.  **ツールの起動:** Webブラウザで [https://shao-game.github.io/Shahnaz-calc/](https://shao-game.github.io/Shahnaz-calc/) にアクセスします。
+1.  **ツールの起動:** Webブラウザで [https://shao-game.github.io/Shanaz-Attack-Calculator/](https://shao-game.github.io/Shanaz-Attack-Calculator/) にアクセスします。
 2.  **基礎攻撃力の入力:** 画面右下（または下部）の入力欄に、シャナズの「基礎攻撃力」を入力します。
 3.  **バフの切り替え:** リスト内の項目をクリックして、適用したいバフをオンにします。
 4.  **オプションの選択:** 「個性」や「武器」など、段階があるものはドロップダウンから現在のステータスを選択してください。
@@ -39,7 +39,7 @@ A specialized web-based tool to calculate the final attack power and total buff 
 * **Multi-language Support:** The tool itself is available in English, Japanese, and Korean.
 
 ### How to Use
-1.  **Open the Tool:** Access [https://shao-game.github.io/Shahnaz-calc/](https://shao-game.github.io/Shahnaz-calc/) using a web browser.
+1.  **Open the Tool:** Access [https://shao-game.github.io/Shanaz-Attack-Calculator/](https://shao-game.github.io/Shanaz-Attack-Calculator/) using a web browser.
 2.  **Set Base Attack:** Enter Shanaz's base attack in the input field.
 3.  **Toggle Buffs:** Click on the buff items in the list to activate them.
 4.  **Select Options:** For "Trait", "Weapon", etc., use the dropdown menus to select the appropriate level.
@@ -61,7 +61,7 @@ This is an unofficial tool created by me personally and is not affiliated with t
 * **다국어 지원:** 도구 내에서 한국어, 영어, 일본어를 지원합니다.
 
 ### 사용 방법
-1.  **도구 실행:** 웹 브라우저로 [https://shao-game.github.io/Shahnaz-calc/](https://shao-game.github.io/Shahnaz-calc/) 에 접속합니다.
+1.  **도구 실행:** 웹 브라우저로 [https://shao-game.github.io/Shanaz-Attack-Calculator/](https://shao-game.github.io/Shanaz-Attack-Calculator/) 에 접속합니다.
 2.  **기본 공격력 입력:** 화면 입력창에 샤나즈의 "기본 공격력"을 입력합니다.
 3.  **버프 전환:** 목록에서 적용할 버프 항목을 클릭하여 활성화합니다.
 4.  **옵션 선택:** "개성"이나 "무기" 등 단계가 있는 항목은 드롭다운 메뉴를 사용하여 현재 상태를 선택합니다.
